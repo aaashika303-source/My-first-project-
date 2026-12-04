@@ -21,6 +21,5 @@ Features
 Enter food product details.
 Check food expiry status.
 Display the result.
-Simple and user-friendly program.
 Conclusion
-This project helps users understand the importance of checking food expiry dates. It also demonstrates how C programming concepts can be used to solve real-life problems.
+This project helps users understand the importance of checking food expiry dates. It also demonstrates the practical applications of C programming.
